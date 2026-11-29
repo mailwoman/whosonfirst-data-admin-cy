@@ -9,6 +9,19 @@
     "geom:bbox":"33.16875,35.33263,33.16875,35.33263",
     "geom:latitude":35.33263,
     "geom:longitude":33.16875,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"2222",
+    "gn:asciiname":"Agios Loukas",
+    "gn:country_code":"CY",
+    "gn:dem":225,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11952716,
+    "gn:latitude":35.33263,
+    "gn:longitude":33.16875,
+    "gn:modification_date":"2021-01-10",
+    "gn:name":"Agios Loukas",
+    "gn:timezone":"Asia/Nicosia",
     "iso:country":"CY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682393 (\u039a\u03b5\u03c1\u03cd\u03bd\u03b5\u03b9\u03b1), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11952716: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11952716"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +80,7 @@
         }
     ],
     "wof:id":9895016124,
-    "wof:lastmodified":1795735093,
+    "wof:lastmodified":1795932434,
     "wof:name":"Agios Loukas",
     "wof:parent_id":85682393,
     "wof:placetype":"locality",

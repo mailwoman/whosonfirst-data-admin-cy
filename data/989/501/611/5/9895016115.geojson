@@ -9,6 +9,19 @@
     "geom:bbox":"33.31464,35.33269,33.31464,35.33269",
     "geom:latitude":35.33269,
     "geom:longitude":33.31464,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"2000",
+    "gn:asciiname":"Pano Kyrenia",
+    "gn:country_code":"CY",
+    "gn:dem":39,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11952703,
+    "gn:latitude":35.33269,
+    "gn:longitude":33.31464,
+    "gn:modification_date":"2021-01-10",
+    "gn:name":"Pano Kyrenia",
+    "gn:timezone":"Asia/Nicosia",
     "iso:country":"CY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682393 (\u039a\u03b5\u03c1\u03cd\u03bd\u03b5\u03b9\u03b1), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11952703: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11952703"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +80,7 @@
         }
     ],
     "wof:id":9895016115,
-    "wof:lastmodified":1795735093,
+    "wof:lastmodified":1795932434,
     "wof:name":"Pano Kyrenia",
     "wof:parent_id":85682393,
     "wof:placetype":"locality",

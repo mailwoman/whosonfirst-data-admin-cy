@@ -9,6 +9,19 @@
     "geom:bbox":"33.62453,34.93916,33.62453,34.93916",
     "geom:latitude":34.93916,
     "geom:longitude":33.62453,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"4000",
+    "gn:asciiname":"Agioi Anargyroi I",
+    "gn:country_code":"CY",
+    "gn:dem":19,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12110856,
+    "gn:latitude":34.93916,
+    "gn:longitude":33.62453,
+    "gn:modification_date":"2021-01-10",
+    "gn:name":"Agioi Anargyroi I",
+    "gn:timezone":"Asia/Nicosia",
     "iso:country":"CY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682407 (Larnaca), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12110856: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12110856"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016152,
-    "wof:lastmodified":1795735093,
+    "wof:lastmodified":1795932434,
     "wof:name":"Agioi Anargyroi I",
     "wof:parent_id":85682407,
     "wof:placetype":"locality",

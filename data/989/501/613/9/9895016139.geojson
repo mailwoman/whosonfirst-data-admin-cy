@@ -9,6 +9,19 @@
     "geom:bbox":"33.36435,35.13953,33.36435,35.13953",
     "geom:latitude":35.13953,
     "geom:longitude":33.36435,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"1012",
+    "gn:asciiname":"Apostolos Varnavas kai Agios Makarios",
+    "gn:country_code":"CY",
+    "gn:dem":191,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11979293,
+    "gn:latitude":35.13953,
+    "gn:longitude":33.36435,
+    "gn:modification_date":"2021-01-10",
+    "gn:name":"Apostolos Varnavas kai Agios Makarios",
+    "gn:timezone":"Asia/Nicosia",
     "iso:country":"CY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682397 (\u039b\u03b5\u03c5\u03ba\u03c9\u03c3\u03af\u03b1), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11979293: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11979293"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016139,
-    "wof:lastmodified":1795735093,
+    "wof:lastmodified":1795932434,
     "wof:name":"Apostolos Varnavas kai Agios Makarios",
     "wof:parent_id":85682397,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"33.17499,35.33236,33.17499,35.33236",
     "geom:latitude":35.33236,
     "geom:longitude":33.17499,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"2222",
+    "gn:asciiname":"Agia Anastasia",
+    "gn:country_code":"CY",
+    "gn:dem":190,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11952717,
+    "gn:latitude":35.33236,
+    "gn:longitude":33.17499,
+    "gn:modification_date":"2021-01-10",
+    "gn:name":"Agia Anastasia",
+    "gn:timezone":"Asia/Nicosia",
     "iso:country":"CY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682393 (\u039a\u03b5\u03c1\u03cd\u03bd\u03b5\u03b9\u03b1), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11952717: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11952717"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +80,7 @@
         }
     ],
     "wof:id":9895016125,
-    "wof:lastmodified":1795735093,
+    "wof:lastmodified":1795932434,
     "wof:name":"Agia Anastasia",
     "wof:parent_id":85682393,
     "wof:placetype":"locality",
