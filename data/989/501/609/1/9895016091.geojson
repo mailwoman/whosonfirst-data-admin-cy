@@ -9,6 +9,19 @@
     "geom:bbox":"33.06746,34.70221,33.06746,34.70221",
     "geom:latitude":34.70221,
     "geom:longitude":33.06746,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"5012",
+    "gn:asciiname":"Ayios Stylianos",
+    "gn:country_code":"CY",
+    "gn:dem":43,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11903070,
+    "gn:latitude":34.70221,
+    "gn:longitude":33.06746,
+    "gn:modification_date":"2021-01-10",
+    "gn:name":"Ayios Stylianos",
+    "gn:timezone":"Asia/Nicosia",
     "iso:country":"CY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682411 (Limassol), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11903070: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11903070"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016091,
-    "wof:lastmodified":1795735093,
+    "wof:lastmodified":1795932434,
     "wof:name":"Ayios Stylianos",
     "wof:parent_id":85682411,
     "wof:placetype":"locality",

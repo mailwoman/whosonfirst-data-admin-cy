@@ -9,6 +9,19 @@
     "geom:bbox":"33.95018,35.10693,33.95018,35.10693",
     "geom:latitude":35.10693,
     "geom:longitude":33.95018,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"3000",
+    "gn:asciiname":"Agia Zoni",
+    "gn:country_code":"CY",
+    "gn:dem":21,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11951809,
+    "gn:latitude":35.10693,
+    "gn:longitude":33.95018,
+    "gn:modification_date":"2021-01-10",
+    "gn:name":"Agia Zoni",
+    "gn:timezone":"Asia/Famagusta",
     "iso:country":"CY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682389 (\u0391\u03bc\u03bc\u03cc\u03c7\u03c9\u03c3\u03c4\u03bf\u03c2), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11951809: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11951809"
         }
     ],
     "mz:is_current":1,
@@ -62,7 +80,7 @@
         }
     ],
     "wof:id":9895016106,
-    "wof:lastmodified":1795735093,
+    "wof:lastmodified":1795932434,
     "wof:name":"Agia Zoni",
     "wof:parent_id":85682389,
     "wof:placetype":"locality",

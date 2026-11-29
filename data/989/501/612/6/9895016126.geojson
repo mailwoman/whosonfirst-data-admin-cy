@@ -9,7 +9,20 @@
     "geom:bbox":"33.17236,35.33776,33.17236,35.33776",
     "geom:latitude":35.33776,
     "geom:longitude":33.17236,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"2222",
+    "gn:asciiname":"Prodromos",
+    "gn:country_code":"CY",
+    "gn:dem":98,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11952718,
+    "gn:latitude":35.33776,
+    "gn:longitude":33.17236,
+    "gn:modification_date":"2021-01-10",
+    "gn:name":"Prodromos",
     "gn:population":102,
+    "gn:timezone":"Asia/Nicosia",
     "iso:country":"CY",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85682393 (\u039a\u03b5\u03c1\u03cd\u03bd\u03b5\u03b9\u03b1), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11952718: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11952718"
         }
     ],
     "mz:is_current":1,
@@ -63,7 +81,7 @@
         }
     ],
     "wof:id":9895016126,
-    "wof:lastmodified":1795735093,
+    "wof:lastmodified":1795932434,
     "wof:name":"Prodromos",
     "wof:parent_id":85682393,
     "wof:placetype":"locality",

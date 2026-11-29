@@ -9,6 +9,19 @@
     "geom:bbox":"33.00397,34.68088,33.00397,34.68088",
     "geom:latitude":34.68088,
     "geom:longitude":33.00397,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"5022",
+    "gn:asciiname":"Apostle Barnabas",
+    "gn:country_code":"CY",
+    "gn:dem":40,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11903079,
+    "gn:latitude":34.68088,
+    "gn:longitude":33.00397,
+    "gn:modification_date":"2021-01-10",
+    "gn:name":"Apostle Barnabas",
+    "gn:timezone":"Asia/Nicosia",
     "iso:country":"CY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682411 (Limassol), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11903079: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11903079"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016099,
-    "wof:lastmodified":1795735093,
+    "wof:lastmodified":1795932434,
     "wof:name":"Apostle Barnabas",
     "wof:parent_id":85682411,
     "wof:placetype":"locality",

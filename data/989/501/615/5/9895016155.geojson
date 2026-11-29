@@ -9,6 +9,19 @@
     "geom:bbox":"33.59029,34.94432,33.59029,34.94432",
     "geom:latitude":34.94432,
     "geom:longitude":33.59029,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"4010",
+    "gn:asciiname":"Agios Fanourios",
+    "gn:country_code":"CY",
+    "gn:dem":53,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12110859,
+    "gn:latitude":34.94432,
+    "gn:longitude":33.59029,
+    "gn:modification_date":"2021-01-10",
+    "gn:name":"Agios Fanourios",
+    "gn:timezone":"Asia/Nicosia",
     "iso:country":"CY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682407 (Larnaca), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12110859: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12110859"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016155,
-    "wof:lastmodified":1795735093,
+    "wof:lastmodified":1795932434,
     "wof:name":"Agios Fanourios",
     "wof:parent_id":85682407,
     "wof:placetype":"locality",

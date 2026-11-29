@@ -9,6 +9,19 @@
     "geom:bbox":"33.58308,34.90808,33.58308,34.90808",
     "geom:latitude":34.90808,
     "geom:longitude":33.58308,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"4010",
+    "gn:asciiname":"Vlachos",
+    "gn:country_code":"CY",
+    "gn:dem":28,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12110862,
+    "gn:latitude":34.90808,
+    "gn:longitude":33.58308,
+    "gn:modification_date":"2021-01-10",
+    "gn:name":"Vlachos",
+    "gn:timezone":"Asia/Nicosia",
     "iso:country":"CY",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85682407 (Larnaca), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12110862: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12110862"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895016158,
-    "wof:lastmodified":1795735093,
+    "wof:lastmodified":1795932434,
     "wof:name":"Vlachos",
     "wof:parent_id":85682407,
     "wof:placetype":"locality",
