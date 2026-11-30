@@ -14,6 +14,12 @@
     "lbl:longitude":33.001941,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101756199 name=Pano Polemidia language=pol privateuse=variant: \"Pano Polemidia is the separate adjacent community north of Kato Polemidia, a different place.\"",
+            "property":"name:pol_x_variant"
+        }
+    ],
     "mps:latitude":34.686701,
     "mps:longitude":33.001941,
     "mz:hierarchy_label":1,
@@ -81,9 +87,6 @@
     ],
     "name:pol_x_preferred":[
         "Kato Polemidia"
-    ],
-    "name:pol_x_variant":[
-        "Pano Polemidia"
     ],
     "name:por_x_preferred":[
         "Kato Polemidia"
@@ -170,7 +173,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1690869199,
+    "wof:lastmodified":1796066469,
     "wof:name":"\u039a\u03ac\u03c4\u03c9 \u03a0\u03bf\u03bb\u03b5\u03bc\u03af\u03b4\u03b9\u03b1",
     "wof:parent_id":85682411,
     "wof:placetype":"locality",
